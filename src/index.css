@@ -1,3 +1,0 @@
-@import "tailwindcss";
-@theme { --font-sans: "Bricolage Grotesque", sans-serif; --font-code: "IBM Plex Mono", monospace; }
-body { background: #f2f4fb; color: #16203a; }
