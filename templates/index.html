@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CIN and LLPIN checker | FileSure</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <h1>What does this CIN say?</h1>
+  <p class="muted">Paste CINs or LLPINs, one per line. Results appear as you type.</p>
+  <textarea id="input" rows="6" spellcheck="false" aria-label="CINs and LLPINs, one per line" placeholder="L17110MH1973PLC019786&#10;AAA-1234"></textarea>
+  <div class="row"><button id="examples">Try examples</button><button id="clear" hidden>Clear</button><button id="pick">Upload .txt or .csv</button><input type="file" id="upload" accept=".txt,.csv" hidden><button id="theme">Dark / light</button></div>
+  <p id="status" role="status"></p>
+  <section id="empty" class="card">
+    <h2>How a 21-character CIN is built</h2>
+    <div id="anatomy"></div>
+    <p class="muted">An LLPIN is three letters, a hyphen and four digits, like AAA-1234.</p>
+  </section>
+  <section id="output" hidden>
+    <div id="stats"></div>
+    <div id="chart" class="card"></div>
+    <input type="search" id="search" placeholder="Search by number, state, type or year" aria-label="Search results">
+    <div class="row"><div class="row" id="filters"></div><button id="csv" class="end">Download CSV</button><button id="print">Print / PDF</button></div>
+    <ul id="list"></ul>
+    <button id="more" hidden>Show 50 more</button>
+  </section>
+  <details class="card"><summary>State codes and company types</summary>
+    <p>{% for code, name in states.items() %}<span class="chip"><b>{{ code }}</b> {{ name }}</span>{% endfor %}</p>
+    <hr>
+    <p>{% for code, name in types.items() %}<span class="chip"><b>{{ code }}</b> {{ name }}</span>{% endfor %}</p>
+  </details>
+  <footer class="muted">This checks the format only. It does not confirm that a company or LLP exists. Verify on the MCA portal.</footer>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

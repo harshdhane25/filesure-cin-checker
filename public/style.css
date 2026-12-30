@@ -1,0 +1,63 @@
+* { box-sizing: border-box; margin: 0; }
+body { background: #f2f4fb; color: #16203a; font: 16px/1.5 "Bricolage Grotesque", sans-serif; }
+main { max-width: 48rem; margin: auto; padding: 2rem 1rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+h1 { font-size: clamp(2rem, 7vw, 3.2rem); line-height: 1.1; letter-spacing: -.02em; }
+h2 { font-size: 1.1rem; }
+textarea, code, .strip b { font-family: "IBM Plex Mono", monospace; }
+textarea { width: 100%; padding: .75rem; font-size: 1rem; border: 2px solid #cbd2e6; border-radius: 10px; resize: vertical; }
+textarea:focus { border-color: #3730a3; outline: none; }
+button { font: 600 .9rem "Bricolage Grotesque", sans-serif; padding: .55rem .8rem; border: 1px solid #cbd2e6; border-radius: 8px; background: #fff; color: inherit; cursor: pointer; }
+button:hover, button:focus-visible { border-color: #3730a3; }
+button[aria-pressed="true"] { background: #3730a3; border-color: #3730a3; color: #fff; }
+[hidden] { display: none !important; }
+.row { display: flex; flex-wrap: wrap; gap: .5rem; }
+.end { margin-left: auto; }
+section, ul { display: grid; grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+ul { list-style: none; padding: 0; }
+.card { background: #fff; border-radius: 10px; padding: 1rem; }
+li.card { display: grid; grid-template-columns: minmax(0, 1fr); gap: .75rem; border-left: 5px solid; }
+li.good { border-color: #047857; }
+li.bad { border-color: #b91c1c; }
+.head { display: flex; justify-content: space-between; gap: .5rem; }
+.head strong { flex-shrink: 0; font-size: .9rem; }
+.good strong { color: #047857; }
+.bad strong { color: #b91c1c; }
+code { word-break: break-all; }
+.strip { display: flex; flex-wrap: wrap; gap: .5rem .25rem; }
+.strip span { display: grid; justify-items: center; }
+.strip b { padding: .2rem .35rem; border-radius: 5px; font-size: clamp(.9rem, 4vw, 1.5rem); }
+.c0 { background: #ddd6fe; } .c1 { background: #bae6fd; } .c2 { background: #a7f3d0; }
+.c3 { background: #fde68a; } .c4 { background: #fecdd3; } .c5 { background: #e2e8f0; }
+small, dt { font-size: .75rem; color: #5b6478; }
+dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: .75rem; }
+dd { font-weight: 600; }
+.muted { color: #5b6478; font-weight: 400; }
+.error { color: #991b1b; }
+.warning, #status { color: #92400e; }
+
+#stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr)); gap: .5rem; }
+#stats b { display: block; font-size: 1.8rem; color: #4f46e5; }
+#chart { display: grid; gap: .4rem; }
+.bar { display: grid; grid-template-columns: 8rem 1fr 2rem; gap: .5rem; align-items: center; font-size: .85rem; }
+.bar i { height: .6rem; border-radius: 9px; background: #4f46e5; }
+.summary { display: flex; justify-content: space-between; align-items: start; gap: .5rem; }
+.fix { justify-self: start; text-align: left; border-style: dashed; word-break: break-all; }
+.strip b { color: #16203a; }
+.strip b.wrong { background: #fecaca; outline: 2px solid #b91c1c; }
+input[type=search] { width: 100%; font: inherit; padding: .5rem .75rem; border: 1px solid #cbd2e6; border-radius: 8px; }
+.chip { display: inline-block; margin: .15rem; padding: .1rem .5rem; border: 1px solid #cbd2e6; border-radius: 99px; font-size: .8rem; }
+summary { cursor: pointer; font-weight: 600; }
+.dark body { background: #0f1424; color: #e8ebf7; }
+.dark .card { background: #1a2136; }
+.dark button, .dark textarea, .dark input { background: #1a2136; color: #e8ebf7; border-color: #3b4675; }
+.dark button[aria-pressed="true"] { background: #4f46e5; }
+.dark .muted, .dark small, .dark dt { color: #a3acc7; }
+.dark #stats b { color: #a5b4fc; }
+.dark .error, .dark .bad strong { color: #fca5a5; }
+.dark .good strong { color: #34d399; }
+.dark .warning, .dark #status { color: #fcd34d; }
+@media print {
+  textarea, button, input, details, #status { display: none !important; }
+  body, .dark body, .dark .card { background: #fff; color: #000; }
+}
+#stats { grid-template-columns: repeat(4, 1fr); } #stats .card { padding: .5rem .6rem; line-height: 1.2; } #stats b { font-size: 1.4rem; }
