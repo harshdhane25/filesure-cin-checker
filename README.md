@@ -8,7 +8,7 @@ Paste a list of identification numbers, check their formats, understand what eac
 
 | Item | Link |
 |---|---|
-| **Live Page** | https://filesure-cin-checker-psi-sooty.vercel.app |
+| **Live Page** | https://harshdhane25-filesure-cin-checker.vercel.app/ |
 | **GitHub Repository** | https://github.com/harshdhane25/filesure-cin-checker |
 | **Demo Video** | https://www.loom.com/share/696714b003154ff39f10ad37ae302cb5 |
 
